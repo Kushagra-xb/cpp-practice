@@ -10,7 +10,7 @@ FIND BIGGEST ELEMENT IN 2D ARRAY✅
 SMALLEST ELEMENT IN 2D ARRAY✅
 ADDITION OF TWO 2D ARRAYS ✅
 TRANSPOSE OF 2D ARRAY✅
-MULTIPLICATION OF TWO 2D ARRAYS ⭐⭐⭐⭐⭐
+MULTIPLICATION OF TWO 2D ARRAYS ⭐⭐⭐⭐⭐ ✅✅
 */
 
 /*
@@ -92,12 +92,12 @@ for(int i=0;i<n;i++){
 for(int i=0;i<n;i++){
     for(int j=0;j<n;j++){
        if(A[i][j]>big){
-        big =A[i][j];
+        big[0][0] =A[i][j];
        }
     }
 }
 cout<<"Biggest Element: "<<big<<endl;
-*/
+
 
 int n{};
 cin>>n;
@@ -121,4 +121,37 @@ for(int i=0;i<n;i++){
 }
 
 }
+*/
 
+int n{},m{},a{},b{};
+cout<<"order of matrix A: ";
+cin>>n>>m;
+cout<<"order of matrix B: ";
+cin>>a>>b;
+if(m == a){
+int A[n][n],B[n][n],mult[n][n];
+cout<<"Matrix A: "<<endl;
+for(int i=0;i<n;i++){
+    for(int j=0;j<m;j++){
+        cin>>A[i][j];
+    }
+}
+cout<<"Matrix B: "<<endl;
+for(int i=0;i<a;i++){
+    for(int j=0;j<b;j++){
+        cin>>B[i][j];
+    }
+}
+cout<<"Multiplication of Matrix A & Matrix B: "<<endl;
+for(int i=0;i<n;i++){
+    for(int j=0;j<b;j++){
+        mult[i][j]=0;
+        for(int k=0;k<m;k++){
+            mult[i][j] += A[i][k]*B[k][j];
+        } cout<<mult[i][j]<<" ";
+        
+    }cout<<endl;
+}
+}else{
+    cout<<"Multiplication not possible";
+}}
